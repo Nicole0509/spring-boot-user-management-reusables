@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: UserManagementReusable
+
+
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    password: Nicole0509
+    username: postgres
+    url: jdbc:postgresql://localhost:5432/reusables
+
+  jpa:
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: 8081
